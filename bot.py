@@ -9,7 +9,7 @@ from datetime import datetime
 
 # Настройки
 logging.basicConfig(level=logging.INFO)
-TOKEN = "MTQ4OTM0NTEyMDc2Njc4NzYwNA.G3hbJ6.gfMb0EnMXIAUOYB6V2bZ9azs3xc-q7pvclBBPE"
+TOKEN = "MTQ4OTM0NTEyMDc2Njc4NzYwNA.GYJkR1.pOk4Nvoaua08TmtEU_XorhNs_9UbTV_rKltnBQ"
 DATA_FILE = "manager_data.json"
 OWNER_ID = 1305160929377521677
 
